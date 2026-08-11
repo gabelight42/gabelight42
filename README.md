@@ -10,4 +10,4 @@ Data Analyst pursuing an MS in Business Analytics at Wake Forest, with a BS in S
 
 **Skills:** Predictive Modeling · Machine Learning · Feature Engineering · Data Visualization · Statistical Analysis · Data Automation
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/gabe-light)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/gabe-light) · [Portfolio](https://gabelight42.github.io/)
